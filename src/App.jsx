@@ -31,7 +31,7 @@ export default function FileUploadUI() {
     for (let attempt = 1; attempt <= 2; attempt++) {
       try {
         await axios.post(
-          "http://localhost:5678/webhook/upload-call",
+          "https://YOUR_N8N_DOMAIN/webhook/upload-call",
           formData,
           {
             headers: { "Content-Type": "multipart/form-data" },
